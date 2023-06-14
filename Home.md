@@ -1,5 +1,3 @@
-Welcome to the ai111b wiki!
+[Mid Term](Mid.md)
 
-[Mid-term](Mid.md)
-
-[Final-Term](Final.md)
+[Final Term](Final.md)
