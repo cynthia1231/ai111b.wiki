@@ -62,7 +62,7 @@ const detector = ml5.pitchDetection(model, audioContext, stream, callback);
 getAudioContext()  
 is actually a helper function in p5.js
 
-# [Guitar Tuner](https://editor.p5js.org/cynthia1231/sketches/asAaz0Kg0)
+# [Guitar Tuner Remake](https://editor.p5js.org/cynthia1231/sketches/asAaz0Kg0)
 
 
 ## REFERANCE
