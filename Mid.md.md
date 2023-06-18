@@ -1,5 +1,8 @@
 # Guitar Tuner with Machine Learning Pitch Detection Model  
-
+Refer to _Ukulele Tuner with Machine Learning_  
+Learning ml5.js, p5.js,  
+changing the guitar tune,  
+beautifying interface.
 ## ml5.js  
 ### Why ml5.js
 >ml5.js aims to make machine learning approachable for a broad audience of artists, creative coders, and students.  
@@ -40,6 +43,8 @@ pitch.getPitch((err, frequency) => {
   console.log(frequency);
 });
 ```
+Ask for a pitch, then when it hears something, it console logs it.
+
 ### Usage
 #### Initialize
 ```js
