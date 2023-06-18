@@ -71,3 +71,4 @@ Press the login button, and a login message box will pop up if the identificatio
 [YouTube I](https://www.youtube.com/watch?v=z_dbnYHAQYg)  
 [face-attendance-system](https://github.com/computervisioneng/face-attendance-system)  
 [face_recognition](https://github.com/ageitgey/face_recognition)  
+[Opencv_face_recognition](https://opencv.org/opencv-face-recognition/)
