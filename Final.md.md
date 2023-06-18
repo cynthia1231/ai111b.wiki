@@ -60,12 +60,12 @@ pip3 install face_recognition
 ```
 ## [CODE](https://github.com/cyncyn23/ai111b/tree/main/Final)
 ### Directions
-Main window has three button (login, logout, new user registration)
-Press Register button will pop up the screenshot selfie and ask the user to enter the user name
-then, Jump out of the message box to complete the registration
-Press the login button, and a login message box will pop up if the identification is successful. Unrecognized, a prompt box will pop up to remind you. Press the login button, and a login message box will pop up if the identification is successful.
-```Log,txt``` record login dynamics
-``Db folder(.pickle)``` Store registered user data
+Main window has three button (login, logout, new user registration)  
+Press Register button will pop up the screenshot selfie and ask the user to enter the user name  
+then, Jump out of the message box to complete the registration  
+Press the login button, and a login message box will pop up if the identification is successful. Unrecognized, a prompt box will pop up to remind  you. Press the login button, and a login message box will pop up if the identification is successful.  
+```Log,txt``` record login dynamics  
+```Db folder(.pickle)``` Store registered user data  
 
 ## REFERANCE
 [YouTube I](https://www.youtube.com/watch?v=z_dbnYHAQYg)  
